@@ -1,0 +1,29 @@
+Politique de confidentialité — Devis Facile
+Application : Devis Facile (com.louange.devisfacile.qkxmpv)
+Contact : [meite.phetegue@gmail.com]
+1. Principe général : application 100 % locale
+Devis Facile fonctionne entièrement hors ligne. L'application ne dispose d'aucun accès à Internet : les permissions réseau (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE) sont explicitement retirées du manifeste de l'application.
+Nous ne collectons, ne transmettons, ne vendons et ne partageons aucune donnée personnelle avec l'éditeur ou des tiers.
+2. Données enregistrées sur votre appareil
+Les informations que vous saisissez volontairement dans l'application (profil entreprise, logo, coordonnées des clients, catalogue d'articles, devis, factures, signatures et préférences) sont enregistrées exclusivement en local sur votre appareil dans une base de données chiffrée (SQLCipher, dont la clé est protégée par Android Keystore).
+Sauvegarde automatique cloud désactivée (allowBackup="false").
+Verrouillage local : votre code PIN ou mot de passe est stocké sous forme d'empreinte chiffrée salée (PBKDF2-HMAC-SHA256) et n'est jamais enregistré en clair.
+Sauvegardes manuelles : lorsque vous exportez une sauvegarde, le fichier est chiffré localement (AES-256-GCM) avec le mot de passe de votre choix et enregistré à l'emplacement que vous sélectionnez sur votre appareil.
+3. Autorisations utilisées
+Devis Facile applique le principe du moindre privilège :
+Biométrie (USE_BIOMETRIC) : utilisée uniquement sur demande pour déverrouiller localement l'application via le système Android. Aucune donnée biométrique n'est lue, stockée ou transmise par l'application.
+Sélecteur photo Android (sans permission de stockage) : utilisé uniquement lorsque vous choisissez un logo pour votre entreprise.
+Partage temporaire de fichiers (FileProvider) : utilisé uniquement lorsque vous choisissez manuellement d'exporter ou de partager un PDF généré.
+Appel téléphonique (ACTION_DIAL) : ouvre simplement l'application Téléphone de votre appareil lorsque vous touchez le bouton d'appel d'un client (aucun appel automatique, aucune permission d'appel).
+4. Publicité, mesure d'audience et services tiers
+Devis Facile ne contient aucune publicité, aucun SDK d'analyse ou de suivi, aucun compte utilisateur obligatoire et aucun service cloud (ni Firebase, ni serveur distant).
+5. Suppression et contrôle de vos données
+Vous gardez le contrôle total sur vos données à tout moment :
+Vous pouvez modifier ou supprimer vos devis, clients, articles et logo directement dans l'application.
+La désinstallation de l'application ou la suppression des données de stockage dans les paramètres Android efface définitivement toutes les données locales (sauf les fichiers de sauvegarde ou PDF que vous avez exportés manuellement).
+6. Protection des mineurs
+Devis Facile est un outil de gestion professionnelle destiné aux artisans, indépendants et petites entreprises. Il ne cible pas les enfants et ne collecte aucune donnée auprès de mineurs.
+7. Modifications de cette politique
+Cette politique pourra être mise à jour en cas d'évolution de l'application. La date de dernière mise à jour figurera toujours en haut de cette page.
+8. Contact
+Pour toute question relative à cette politique de confidentialité ou à la sécurité de vos données : [meite.phetegue@gmail.com].
