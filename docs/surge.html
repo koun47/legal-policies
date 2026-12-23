@@ -1,0 +1,95 @@
+Politique de confidentialité — Surge  FR
+Application : Surge (com.louange.surge.vqkrmx)
+Contact : meite.phetegue@gmail.com
+
+1. Principe général : 100 % local et hors-ligne
+Surge est conçu pour fonctionner entièrement hors-ligne, sans compte, sans serveur et sans cloud.
+La permission INTERNET est explicitement retirée de l’application : Surge ne peut envoyer aucune donnée sur Internet.
+Aucune donnée personnelle, sportive ou de santé n’est collectée, vendue, partagée ou transférée à des tiers.
+L’application n’intègre aucun outil d’analyse (analytics), aucun traceur publicitaire et aucune publicité.
+2. Données enregistrées localement sur votre appareil
+Toutes les informations que vous saisissez ou générez restent strictement stockées sur votre téléphone :
+Profil sportif : prénom (facultatif), âge (facultatif, utilisé pour estimer vos zones de fréquence cardiaque), objectif, niveau, matériel disponible, jours d’entraînement et zones sensibles.
+Check-ins quotidiens : qualité du sommeil, niveau d’énergie et courbatures.
+Historique d’entraînement : séances réalisées, durée, effort ressenti (RPE), charge d’entraînement, records personnels, et tracés GPS vectoriels (uniquement pour les sorties en extérieur avec GPS activé).
+Préférences de l’application : langue, thème (clair/sombre/système), animations réduites, retours vocaux/haptiques, verrouillage biométrique et dernier capteur cardio Bluetooth mémorisé.
+3. Permissions facultatives et finalités
+Toutes les permissions ci-dessous sont optionnelles. Surge fonctionne même si vous les refusez.
+Localisation & service au premier plan (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION, FOREGROUND_SERVICE, FOREGROUND_SERVICE_LOCATION, POST_NOTIFICATIONS)
+Utilisées uniquement pendant une sortie en extérieur que vous lancez (course, marche ou vélo) pour mesurer la distance, l’allure et dessiner un tracé vectoriel hors-ligne, même écran éteint. Aucun fond de carte distant n’est téléchargé et aucune position n’est transmise à l’extérieur.
+Bluetooth Low Energy (BLUETOOTH_SCAN avec neverForLocation, BLUETOOTH_CONNECT, et BLUETOOTH/BLUETOOTH_ADMIN sur Android 11 et antérieur)
+Utilisées uniquement si vous choisissez de connecter un capteur de fréquence cardiaque BLE (0x180D) pour afficher vos battements par minute en direct et enregistrer la moyenne/le maximum de votre séance. Le scan Bluetooth n’est jamais utilisé pour vous localiser.
+Health Connect (READ_STEPS, READ_SLEEP, READ_HEART_RATE)
+Demandées séparément et uniquement avec votre consentement explicite, en lecture seule :
+Pas : nombre de pas du jour.
+Sommeil : durée de sommeil des dernières 24 heures.
+Fréquence cardiaque : dernière mesure des dernières 24 heures.
+Ces données servent uniquement à enrichir l’affichage local de votre forme du jour dans Surge. Elles ne sont jamais modifiées, jamais revendues, jamais utilisées à des fins publicitaires et ne quittent jamais votre appareil.
+Biométrie (USE_BIOMETRIC)
+Utilisée uniquement si vous activez le verrouillage de l’application. L’authentification est gérée directement par le système Android : Surge n’accède ni ne stocke jamais vos empreintes, votre visage ou votre code de déverrouillage.
+Vibration et maintien de l’écran (VIBRATE, WAKE_LOCK)
+Utilisées pour les retours haptiques et pour éviter la mise en veille pendant une séance active.
+4. Stockage et sécurité
+Les données locales sont conservées dans une base chiffrée SQLCipher dont la clé est protégée par Android Keystore.
+La sauvegarde automatique Android dans le cloud est désactivée (allowBackup="false").
+Si vous utilisez l’export/import manuel, votre fichier de sauvegarde est chiffré avec PBKDF2 + AES-256-GCM à l’aide du mot de passe que vous choisissez (au moins 8 caractères). Seul l’emplacement de fichier que vous sélectionnez sur votre appareil ou via le sélecteur Android reçoit cette archive chiffrée.
+5. Conservation, contrôle et suppression des données
+Vous gardez un contrôle total sur vos données, à tout moment :
+Suppression d’une séance : possible individuellement depuis l’onglet Progrès.
+Suppression totale : dans Réglages → Supprimer toutes mes données, vous pouvez effacer immédiatement et définitivement votre profil, vos check-ins, vos séances, vos records et votre clé de chiffrement locale.
+Désinstallation : la désinstallation de Surge supprime également l’ensemble des données locales stockées par l’application.
+Révocation des permissions : vous pouvez révoquer à tout moment les autorisations GPS, Bluetooth ou Health Connect depuis les paramètres Android.
+6. Protection des mineurs
+Surge n’est pas destiné aux enfants de moins de 13 ans (ou l’âge minimal requis dans votre pays) et ne collecte sciemment aucune donnée les concernant.
+7. Avertissement santé
+Surge est un outil de bien-être et d’entraînement sportif. Il ne constitue pas un dispositif médical et ne fournit ni diagnostic, ni suivi médical, ni traitement. En cas de doute, de douleur ou de condition médicale particulière, consultez un professionnel de santé.
+8. Modifications et contact
+Si cette politique évolue (par exemple lors de l’ajout d’une nouvelle fonctionnalité), la date de mise à jour en haut de ce document sera modifiée.
+Pour toute question concernant la confidentialité de Surge, vous pouvez écrire à :
+meite.phetegue@gmail.com
+
+1. Core Principle: 100% Local and Offline
+Surge is designed to work entirely offline, with no account, no server, and no cloud.
+The INTERNET permission is explicitly removed from the app: Surge cannot send any data over the internet.
+No personal, fitness, or health data is collected, sold, shared, or transferred to third parties.
+The app contains no analytics tools, no tracking SDKs, and no advertising.
+2. Data Stored Locally on Your Device
+All information you enter or generate stays strictly on your phone:
+Fitness profile: first name (optional), age (optional, used to estimate heart rate zones), goal, level, available equipment, training days, and sensitive areas.
+Daily check-ins: sleep quality, energy level, and soreness.
+Workout history: completed sessions, duration, perceived effort (RPE), training load, personal records, and offline vector GPS traces (only for outdoor workouts started with GPS enabled).
+App preferences: language, theme (light/dark/system), reduced motion, voice and haptic cues, biometric lock, and last paired Bluetooth heart rate sensor.
+3. Optional Permissions and Purposes
+All permissions below are optional. Surge remains fully usable even if you decline them.
+Location & Foreground Service (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION, FOREGROUND_SERVICE, FOREGROUND_SERVICE_LOCATION, POST_NOTIFICATIONS)
+Used only during an outdoor workout you start (run, walk, or cycle) to measure distance, pace, and draw an offline vector route trace, including when the screen is off. No remote map tiles are downloaded, and no location data is ever transmitted externally.
+Bluetooth Low Energy (BLUETOOTH_SCAN with neverForLocation, BLUETOOTH_CONNECT, and legacy BLUETOOTH/BLUETOOTH_ADMIN on Android 11 and below)
+Used only if you choose to connect a BLE heart rate sensor (0x180D) to display live beats per minute and save average/maximum heart rate for your session. Bluetooth scanning is never used to determine your location.
+Health Connect (READ_STEPS, READ_SLEEP, READ_HEART_RATE)
+Requested separately and only with your explicit consent, in read-only mode:
+Steps: step count for today.
+Sleep: total sleep duration over the last 24 hours.
+Heart rate: most recent reading over the last 24 hours.
+This data is used solely on your device to enrich your daily Aura readiness display in Surge. It is never modified, never sold, never used for advertising, and never leaves your device.
+Biometrics (USE_BIOMETRIC)
+Used only if you enable the app lock. Authentication is handled directly by Android: Surge never accesses or stores your fingerprint, face data, or device passcode.
+Vibration and Wake Lock (VIBRATE, WAKE_LOCK)
+Used for haptic feedback and keeping the screen awake during active workouts.
+4. Storage and Security
+Local data is stored in an encrypted SQLCipher database whose key is protected by the Android Keystore.
+Automatic Android cloud backups are disabled (allowBackup="false").
+When using manual export/import, your backup file is encrypted with PBKDF2 + AES-256-GCM using a password you choose (at least 8 characters). Only the file location you select through Android’s file picker receives this encrypted archive.
+5. Retention, Control, and Data Deletion
+You stay in full control of your data at all times:
+Delete a single workout: available directly from the Progress tab.
+Delete all data: in Settings → Delete all my data, you can immediately and permanently erase your profile, check-ins, workouts, personal records, and local encryption key.
+Uninstall: uninstalling Surge also deletes all local data stored by the app.
+Revoke permissions: you can revoke Location, Bluetooth, or Health Connect permissions at any time in Android Settings.
+6. Children’s Privacy
+Surge is not intended for children under 13 (or the minimum age required in your country) and does not knowingly collect any data from them.
+7. Health Disclaimer
+Surge is a wellness and fitness tool. It is not a medical device and does not provide medical advice, diagnosis, monitoring, or treatment. If you have pain, discomfort, or any medical condition, consult a qualified healthcare professional.
+8. Changes and Contact
+If this policy is updated (for example, when adding a new feature), the “Last updated” date at the top of this page will be revised.
+For any privacy questions regarding Surge, contact:
+meite.phetegue@gmail.com
