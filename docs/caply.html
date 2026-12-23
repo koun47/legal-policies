@@ -1,0 +1,40 @@
+Règles de confidentialité — Cap / Caply FR
+
+Application : Cap / Caply (Android)
+
+1. Principe fondamental : 100 % hors ligne
+Cap / Caply fonctionne exclusivement en local sur votre appareil. Aucune permission réseau (INTERNET, ACCESS_NETWORK_STATE) n’est demandée dans le manifest fusionné, aucune donnée n’est envoyée vers nos serveurs et aucune sauvegarde cloud automatique n’est activée (allowBackup="false").
+
+2. Données traitées et stockage local
+Données saisies par l’utilisateur : vos objectifs (Cap), suivis, notes, entrées de journal et réglages restent stockés localement sur l’appareil.
+
+Chiffrement : la base de données (Room v2 chiffrée AES-256 via SQLCipher) est protégée par une clé liée à Android Keystore et reste inaccessible tant que la session est verrouillée.
+
+Accès et sécurité : code PIN haché (PBKDF2) avec temporisation, biométrie optionnelle, FLAG_SECURE réactif (désactivé par défaut en debug pour l’aperçu, actif par défaut en release et ajustable dans les réglages) et mode discret Carnet.
+
+3. Sauvegardes et suppression
+Sauvegardes manuelles (.capbk) : si vous exportez une sauvegarde, le fichier est chiffré en AES-256-GCM avec contrôle d’intégrité et reste sous votre contrôle exclusif.
+
+Suppression totale : vous pouvez effacer l’intégralité des données locales depuis les réglages avec double confirmation.
+
+4. Publicité, télémétrie et partage à des tiers
+Aucune régie publicitaire, aucun SDK de suivi comportemental et aucune revente de données à des tiers.
+
+5. Ressources d’aide et contact
+L’application affiche des numéros d’aide locaux/d’urgence (ex. 3114, 15, 112). Si vous appelez un service externe, l’appel relève de votre opérateur et de l’organisme concerné.
+
+Contact : meite.phetegue@gmail.com (à vérifier avec l’adresse déclarée sur votre fiche Google Play).
+
+Privacy Policy — Cap / Caply (EN)
+
+App: Cap / Caply (Android)
+
+Offline-First Architecture: Cap / Caply runs 100% locally on your device with no network permissions in the merged manifest, no developer servers, and cloud backup disabled (allowBackup="false").
+
+Encrypted Local Storage: User entries and preferences are stored locally in an AES-256 encrypted Room v2 database (SQLCipher) backed by Android Keystore, protected by PBKDF2-hashed PIN lock, optional biometrics, reactive FLAG_SECURE, and Carnet discreet mode.
+
+Backups & Deletion: Manual .capbk exports use AES-256-GCM encryption with integrity checks. Full local deletion is available in Settings with double confirmation.
+
+No Ads or Tracking: No third-party ad networks, analytics SDKs, or data brokers.
+
+Support & Contact: External helpline numbers (such as 3114, 15, 112) are provided for convenience; contact meite.phetegue@gmail.com.
