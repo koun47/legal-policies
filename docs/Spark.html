@@ -1,0 +1,55 @@
+Politique de confidentialité — Spark (FR)
+Application : Spark (com.louange.spark)
+Contact développeur : meite.phetegue@gmail.com
+1. Collecte de données
+Spark ne collecte, ne stocke sur aucun serveur et ne transmet aucune donnée personnelle.
+Aucun compte utilisateur requis.
+Aucun serveur distant ni synchronisation cloud.
+Aucune publicité.
+Aucun outil d’analyse, de suivi, de télémétrie ni SDK tiers de traçage (pas de Firebase Analytics, pas de régie publicitaire).
+L’application ne demande même pas la permission d’accès à Internet (INTERNET).
+2. Stockage local et sécurité
+Toutes vos données (messages vocaux « échos », capsules temporelles, actions quotidiennes, préférences et statistiques de bilan) sont enregistrées exclusivement en local sur votre appareil.
+Chiffrement audio : vos enregistrements vocaux sont chiffrés sur l’appareil en AES-256-GCM grâce à une clé protégée par l’Android Keystore. Ils ne sont déchiffrés qu’en mémoire vive pendant la lecture.
+Sauvegarde automatique désactivée : allowBackup est désactivé et l’application exclut explicitement tous ses fichiers, bases de données et préférences des sauvegardes automatiques du système.
+Export chiffré facultatif : si vous choisissez d’exporter vos données, Spark génère une archive chiffrée (.echo) protégée par votre phrase secrète (PBKDF2WithHmacSHA256, 120 000 itérations + AES-256-GCM), enregistrée uniquement à l’emplacement que vous sélectionnez.
+3. Permissions demandées
+Spark n’utilise que les permissions strictement nécessaires :
+Microphone (RECORD_AUDIO) : demandée uniquement lorsque vous choisissez d’enregistrer un écho vocal ou une capsule. Aucun enregistrement n’a lieu en arrière-plan.
+Biométrie (USE_BIOMETRIC) : facultative, utilisée uniquement si vous activez le verrouillage biométrique de l’application. Les données biométriques sont gérées exclusivement par le système Android et ne sont jamais accessibles par Spark.
+Vibration (VIBRATE) : utilisée pour les retours haptiques (désactivables dans les Réglages).
+4. Suppression et maîtrise de vos données
+Vous pouvez modifier, supprimer un élément individuellement ou effacer définitivement toutes vos données locales (échos, capsules, actions, statistiques et clé de chiffrement Android Keystore) à tout moment depuis l’écran Réglages → Supprimer toutes mes données. Désinstaller l’application supprime également l’ensemble des données locales.
+5. Confidentialité des enfants
+Spark ne collecte sciemment aucune donnée personnelle auprès de qui que ce soit, y compris des enfants.
+6. Avertissement médical
+Spark est un outil personnel d’aide au passage à l’action au quotidien. Il ne constitue ni un dispositif médical, ni un soin, ni un substitut à un professionnel de santé ou à un service d’urgence. En cas de détresse, utilisez les numéros d’aide accessibles depuis la page « Aide en cas de détresse » (l’application ouvre simplement le numéroteur téléphonique de votre appareil sans lire vos appels).
+7. Contact
+Pour toute question relative à cette politique de confidentialité, vous pouvez écrire à : meite.phetegue@gmail.com.
+Privacy Policy — Spark (EN)
+App: Spark (com.louange.spark)
+Developer contact: meite.phetegue@gmail.com
+1. Data Collection
+Spark does not collect, store on external servers, or share any personal data.
+No account required.
+No backend servers or cloud sync.
+No advertisements.
+No analytics, tracking, telemetry, or third-party ad/analytics SDKs.
+The app does not even request the INTERNET permission.
+2. Local Storage & Security
+All data (voice notes/echoes, time capsules, daily actions, settings, and review stats) stays strictly on your device.
+Audio encryption: voice recordings are encrypted locally using AES-256-GCM with a key stored in the Android Keystore, and decrypted strictly in memory during playback.
+Auto-backup disabled: allowBackup is set to false and all app files, databases, and preferences are excluded from Android system backups.
+Optional encrypted export: if you choose to export a backup, Spark creates a passphrase-protected archive (.echo) encrypted with PBKDF2WithHmacSHA256 (120,000 iterations) and AES-256-GCM, saved only where you choose.
+3. Permissions Used
+Microphone (RECORD_AUDIO): requested only while you record an echo or capsule. Never used in the background.
+Biometrics (USE_BIOMETRIC): optional, used only if you enable the biometric app lock. Handled exclusively by Android; Spark never accesses biometric data.
+Vibration (VIBRATE): used for haptic feedback (can be disabled in Settings).
+4. Data Deletion & Control
+You can delete individual items or permanently erase all local data (echoes, capsules, actions, stats, and the Android Keystore key) at any time from Settings → Delete all local data. Uninstalling the app also removes all local data.
+5. Children’s Privacy
+Spark does not knowingly collect any personal information from anyone, including children.
+6. Non-Medical Disclaimer
+Spark is a personal daily action companion and is not medical care, therapy, or an emergency service. If you are in distress, you can open your device’s phone dialer from the “Distress Help” screen (Spark never reads or manages your calls).
+7. Contact
+If you have any questions about this Privacy Policy, please contact: meite.phetegue@gmail.com.
