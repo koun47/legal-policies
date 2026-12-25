@@ -1,0 +1,65 @@
+Politique de confidentialité et règles de sécurité — Still 1
+Application : Still 1 (com.louange.still1.qzmkvx, version 1.0.0)
+Contact : [ meite.phetegue@gmail.com]
+
+1. Principe fondamental : 100 % local, zéro collecte
+Still 1 fonctionne entièrement hors ligne sur l'appareil de l'utilisateur.
+Aucune donnée personnelle n'est collectée, transmise, vendue ou partagée avec l'éditeur ou des tiers.
+Aucun compte utilisateur, aucun serveur cloud, aucune base de données distante.
+Aucun SDK de publicité, de suivi ou d'analyse (analytics), aucun traceur.
+Les permissions INTERNET et ACCESS_NETWORK_STATE sont explicitement supprimées du manifeste Android (tools:node="remove"). L'application ne peut techniquement pas communiquer sur le réseau.
+2. Données stockées localement sur l'appareil
+Toutes les données saisies volontairement restent exclusivement sur l'appareil dans une base locale chiffrée :
+Points quotidiens (humeur, sommeil, stress, intensité éventuelle, objectif du jour)
+Journaux de déclencheurs (heure, lieu, émotion, situation, intensité)
+Plans « Si… alors… » et compteur d'utilisation
+Sessions d'apaisement / envies surmontées (durée, action)
+Réflexions après un écart
+Rituels quotidiens et suivi de complétion
+Journal privé (réflexion, gratitude, humeur)
+Raisons personnelles et proches de confiance (nom, numéro)
+Préférences locales (langue EN/FR, thème, objectif, pays d'urgence choisi manuellement, heure du rappel, date de dernière sauvegarde, paramètres de sécurité)
+3. Permissions Android (principe du moindre privilège)
+Still 1 ne demande aucune permission de localisation, caméra, microphone, contacts, stockage global ou appel téléphonique (CALL_PHONE).
+Les seules permissions déclarées sont :
+VIBRATE : vibrations douces optionnelles pendant l'exercice de respiration.
+POST_NOTIFICATIONS (optionnelle, demandée uniquement si l'utilisateur active le rappel) : envoi d'un rappel quotidien strictement neutre (titre « Notes » / « Carnet », sans aucun mot sensible).
+RECEIVE_BOOT_COMPLETED : reprogrammation du rappel quotidien neutre après un redémarrage du téléphone (uniquement si l'utilisateur l'a activé).
+L'ouverture des numéros d'urgence ou de proches de confiance utilise uniquement Intent.ACTION_DIAL (ouverture du composeur système sans jamais lancer d'appel automatique).
+4. Règles et architecture de sécurité
+Chiffrement au repos de la base de données
+Base Room v2 (cap_encrypted.db, 11 tables) chiffrée via SQLCipher.
+Clé de chiffrement aléatoire de 256 bits (32 octets) protégée par Android Keystore (AES/GCM/NoPadding, 256 bits). La clé n'est jamais stockée en clair.
+Protection contre la sauvegarde cloud automatique
+android:allowBackup="false" et exclusion complète dans backup_rules.xml et data_extraction_rules.xml. Aucune donnée ne remonte vers Google Drive ni un transfert appareil à appareil automatique.
+Verrouillage applicatif et anti-force-brute
+Au choix : code PIN (4 à 6 chiffres) ou mot de passe alphanumérique (4 à 64 caractères).
+Hachage PBKDF2WithHmacSHA256 (120 000 itérations, sel aléatoire unique de 16 octets) et comparaison en temps constant (MessageDigest.isEqual).
+Blocage progressif après 5 essais infructueux (à partir de 30 secondes, doublement exponentiel plafonné à 1 heure).
+Déverrouillage biométrique optionnel via androidx.biometric.
+Verrouillage automatique configurable (Immédiat, 1 min, 5 min, 15 min).
+Protection de l'écran et discrétion
+FLAG_SECURE activé par défaut en version release (désactivable dans Réglages) pour bloquer les captures d'écran et l'aperçu dans les applications récentes.
+Mode discret optionnel remplaçant l'icône et le nom affiché par « Notes » / « Carnet ».
+Cloisonnement strict du mode Urgence
+Le mode urgence reste accessible avant déverrouillage (outil de respiration, vague, sons hors ligne, numéros d'urgence publics).
+Tant que l'application est verrouillée, les raisons personnelles, proches de confiance et plans « Si… alors… » actifs restent strictement masqués et ne sont pas chargés depuis la base.
+L'état de déverrouillage est vérifié en mémoire au sein du processus, sans faire confiance à des paramètres d'Intent externes.
+Sauvegarde manuelle chiffrée (.capbk)
+Export/import uniquement à l'initiative de l'utilisateur via le sélecteur système (SAF).
+Chiffrement AES-256-GCM avec dérivation PBKDF2WithHmacSHA256 (120 000 itérations, sel 16 octets, IV 12 octets, étiquette d'authentification GCM 128 bits).
+Mot de passe obligatoire d'au moins 8 caractères ; toute altération du fichier ou erreur de mot de passe est rejetée.
+Numéros d'urgence sans géolocalisation
+L'annuaire hors ligne (29 pays + saisie manuelle) repose exclusivement sur le choix manuel de l'utilisateur. Aucune lecture GPS, adresse IP ou carte SIM n'est effectuée.
+5. Conservation et suppression des données
+Les données sont conservées uniquement sur l'appareil tant que l'utilisateur choisit de les garder.
+L'utilisateur peut effacer des éléments individuellement (avec confirmation) ou tout supprimer définitivement en une action (double confirmation) depuis Réglages → Supprimer toutes les données : suppression de la base chiffrée (cap_encrypted.db, -wal, -shm, -journal), de la clé Android Keystore, du code PIN/mot de passe, des préférences, des rappels et du mode discret.
+La désinstallation de l'application supprime également l'ensemble des données locales stockées dans le bac à sable Android.
+6. Limites, neutralité et santé
+Still 1 est un compagnon privé d'auto-soutien destiné aux adultes.
+Il n'est pas un dispositif médical, ne pose aucun diagnostic, ne fournit aucun traitement et ne formule aucune promesse de guérison.
+Il ne contient aucun contenu explicite ni méthode punitive et ne présente pas la masturbation comme dangereuse en elle-même.
+En cas de détresse importante ou d'idées suicidaires, l'utilisateur est invité à contacter immédiatement un professionnel de santé ou les secours de son pays.
+7. Modifications et droits
+Les données étant exclusivement locales et inaccessibles à l'éditeur, l'utilisateur exerce directement ses droits d'accès, de rectification, de portabilité (export .capbk) et d'effacement depuis l'application.
+Pour toute question relative à cette politique : [ meite.phetegue@gmail.com].
