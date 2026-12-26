@@ -1,0 +1,41 @@
+Politique de confidentialité — CalmCash
+Application : CalmCash
+Identifiant de package : com.louange.calmcash.brmkqv
+Contact : [ meite.phetegue@gmail.com ]
+1. Principe général : 100 % local et hors ligne
+CalmCash est une application de suivi budgétaire conçue pour fonctionner exclusivement sur votre appareil, sans serveur distant, sans compte en ligne et sans accès à Internet.
+Aucune collecte de données : le développeur ne collecte, ne reçoit, ne stocke et ne vend aucune donnée personnelle ou financière.
+Aucune publicité ni suivi : CalmCash ne contient aucun SDK publicitaire, aucun traceur analytique, ni service cloud (Firebase ou équivalent).
+Aucune transmission réseau : l'application ne demande pas la permission INTERNET.
+2. Données enregistrées localement sur votre appareil
+Les informations que vous saisissez dans l'application restent strictement sur votre téléphone :
+Solde de départ, devise choisie et préférences d'affichage (langue, thème).
+Opérations financières (dépenses, revenus, catégories, libellés, notes, dates).
+Revenus et factures récurrents.
+Objectifs d'épargne et montants réservés.
+En option, si vous créez un compte local : votre nom/prénom affiché, le hachage cryptographique de votre mot de passe et le hachage de votre clé de récupération (aucune adresse e-mail n'est demandée).
+3. Sécurité et chiffrement
+CalmCash met en œuvre plusieurs protections locales :
+Base de données chiffrée : stockage local SQLite chiffré via SQLCipher.
+Protection matérielle : clé de chiffrement de la base protégée par l'Android Keystore.
+Mots de passe et clé de récupération : hachés localement avec Argon2id. Ils ne sont jamais stockés en clair.
+Sauvegarde cloud désactivée : android:allowBackup="false", afin d'empêcher la copie automatique de vos données financières vers des services cloud.
+4. Permissions utilisées
+CalmCash suit le principe du moindre privilège et ne demande qu'une seule permission système :
+Biométrie (USE_BIOMETRIC) : utilisée uniquement, si vous l'activez, pour déverrouiller localement l'application par empreinte digitale ou reconnaissance faciale via l'API système Android. Aucune donnée biométrique n'est lue, copiée ou stockée par CalmCash.
+L'application n'accède ni à votre localisation, ni à vos contacts, ni à votre appareil photo, ni à votre microphone, ni à l'ensemble de votre stockage.
+5. Exports et sauvegardes manuels
+Lorsque vous choisissez explicitement d'exporter vos données via le sélecteur de fichiers Android :
+Sauvegarde chiffrée (.json) : chiffrée avec Argon2id + AES-256-GCM et contrôlée par empreinte SHA-256 avant toute restauration. Vous êtes responsable de la conservation du mot de passe choisi et du fichier exporté.
+Export CSV (.csv) : fichier texte non chiffré destiné aux tableurs, enregistré uniquement à l'emplacement que vous sélectionnez.
+6. Conservation et suppression des données
+Vos données restent sur votre appareil tant que vous ne les supprimez pas.
+Vous pouvez supprimer individuellement vos opérations, récurrences ou objectifs depuis l'application.
+Vous pouvez supprimer les données de l'application depuis les paramètres Android.
+Désinstallation : désinstaller CalmCash efface définitivement toutes les données locales, sauf si vous avez préalablement créé une sauvegarde chiffrée manuelle.
+7. Confidentialité des enfants
+CalmCash ne collecte aucune donnée personnelle auprès de qui que ce soit, y compris des enfants.
+8. Modifications de cette politique
+En cas d'évolution de l'application (par exemple l'ajout d'une nouvelle fonctionnalité ou permission), cette politique sera mise à jour et la date de révision ci-dessus sera modifiée.
+9. Contact
+Pour toute question relative à cette politique de confidentialité, vous pouvez contacter : [ meite.phetegue@gmail.com ].
