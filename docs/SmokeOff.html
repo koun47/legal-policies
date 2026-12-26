@@ -1,0 +1,39 @@
+Règles de confidentialité — SmokeOff
+Application : SmokeOff (com.louange.smokeoff.qtwszn)
+Contact responsable : meite.phetegue@gmail.com
+1. Principe fondamental : 100 % hors ligne et local
+SmokeOff est conçue pour fonctionner entièrement hors ligne sur votre appareil Android.
+L'application ne possède aucune autorisation d'accès à Internet (INTERNET).
+Aucune donnée personnelle n'est envoyée, transmise, vendue ou partagée avec l'éditeur ou avec des tiers.
+L'application n'intègre ni publicité, ni outil d'analyse, ni traceur, ni serveur cloud.
+2. Données enregistrées localement sur votre appareil
+Toutes les informations que vous saisissez restent strictement sur votre téléphone ou tablette afin d'assurer le fonctionnement du programme :
+Profil local (optionnel) : prénom, nom et adresse e-mail (utilisée uniquement comme identifiant local ; aucun e-mail n'est jamais envoyé). Un mode invité anonyme est également disponible sans saisie d'identité.
+Authentification locale : code secret (PIN) et code de récupération.
+Questionnaire de dépendance : réponses au test d'évaluation (notamment inspiré du test de Fagerström), années de tabagisme, tentatives précédentes, motivations et moments difficiles.
+Suivi quotidien : cigarettes enregistrées, envies de fumer (intensité, déclencheur, stratégie utilisée), bilans de bien-être et symptômes (stress, irritabilité, concentration, sommeil, humeur, énergie), routines quotidiennes validées.
+Paramètres financiers : prix du paquet, nombre de cigarettes par paquet, devise choisie (FCFA, Dollar, Dirham, Euro, CHF) et objectifs d'épargne.
+Préférences de l'application : langue (français, anglais, arabe), thème d'affichage et rappels locaux.
+3. Sécurité et protection des données
+SmokeOff applique des mesures de sécurité directement sur l'appareil :
+Les codes secrets (PIN) et les codes de récupération ne sont jamais stockés en clair : ils sont hachés avec PBKDF2WithHmacSHA256 et un sel aléatoire unique.
+Les informations sensibles telles que l'adresse e-mail locale et vos notes personnelles sont chiffrées via AES-256-GCM (à l'aide du magasin de clés sécurisé Android Keystore lorsqu'il est disponible sur l'appareil).
+La sauvegarde automatique cloud et l'extraction vers un autre appareil sont désactivées (allowBackup="false" et règles d'exclusion Android pour la base de données, les préférences et les fichiers locaux).
+4. Autorisations Android demandées
+SmokeOff ne demande que les autorisations strictement nécessaires :
+POST_NOTIFICATIONS (facultative) : utilisée uniquement pour afficher des rappels locaux et messages de motivation programmés sur votre appareil. Vous pouvez les désactiver à tout moment dans les paramètres de l'application ou du système.
+VIBRATE : utilisée pour le retour haptique et les rappels locaux.
+L'application ne demande aucun accès à Internet, à la localisation, aux contacts, au microphone, à la caméra ni au stockage global de l'appareil.
+5. Exportation et suppression de vos données
+Vous gardez un contrôle total sur vos informations :
+Exportation locale : depuis les paramètres, vous pouvez exporter vos données au format JSON vers l'emplacement de votre choix grâce au sélecteur système Android (aucune permission de stockage large n'est requise).
+Suppression complète : vous pouvez supprimer définitivement l'ensemble des données de votre profil local depuis les paramètres de l'application. La désinstallation de SmokeOff efface également toutes les données stockées sur l'appareil.
+6. Protection des mineurs
+SmokeOff est une application de bien-être et d'accompagnement à l'arrêt du tabac destinée principalement à un public adulte. Elle ne collecte volontairement aucune donnée en ligne concernant des mineurs.
+7. Avertissement médical
+SmokeOff est un outil d'accompagnement et de suivi personnel. Les estimations de dépendance (y compris le questionnaire inspiré de Fagerström), les programmes et les contenus éducatifs ne constituent pas un diagnostic médical, ni un avis ou un traitement médical. En cas de symptômes persistants ou de besoin d'accompagnement médical, veuillez consulter un professionnel de santé qualifié.
+8. Modifications de cette politique
+En cas d'évolution de l'application (par exemple ajout de nouvelles fonctionnalités), ces règles de confidentialité pourront être mises à jour. La date de « Dernière mise à jour » en haut de ce document sera alors modifiée.
+9. Contact
+Pour toute question concernant la confidentialité de SmokeOff, vous pouvez contacter :
+E-mail : meite.phetegue@gmail.com
