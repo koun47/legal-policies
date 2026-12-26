@@ -1,0 +1,28 @@
+Politique de confidentialité — BillWise
+Application : BillWise (com.louange.billwise)
+Contact développeur : [ meite.phetegue@gmail.com]
+1. Présentation
+BillWise est un organisateur financier personnel 100 % local, hors ligne, gratuit et sans publicité. L'application n'est pas une banque, ne réalise aucun paiement, ne demande jamais de mot de passe bancaire et ne résilie pas automatiquement vos abonnements auprès des fournisseurs.
+2. Données enregistrées et lieu de stockage
+Toutes les informations que vous saisissez dans BillWise restent stockées uniquement sur votre appareil dans l'espace privé de l'application (base locale SQLite/Room et préférences locales DataStore) :
+Profil local (facultatif) : prénom, nom, étiquette email (non vérifiée et jamais envoyée) et mode invité.
+Données d'organisation : factures, montants, devises, dates, paiements partiels, historique, abonnements, notes et justificatifs joints (photos/PDF).
+Code de sécurité local (facultatif) : si vous activez un code PIN (4 à 6 chiffres), il n'est jamais enregistré en clair. Il est transformé localement par hachage sécurisé (PBKDF2-HMAC-SHA256 avec sel aléatoire).
+Préférences : langue, thème, devise par défaut et délais de rappel.
+BillWise ne collecte, ne transmet, ne vend et ne partage aucune donnée personnelle avec le développeur ni avec des tiers.
+3. Services tiers, publicité et suivi
+Aucun compte cloud / aucun serveur distant (aucune synchronisation cloud, pas de Firebase).
+Aucune publicité et aucun SDK publicitaire.
+Aucun outil d'analyse, de pistage ou de profilage.
+BillWise Scan : fonctionne en mode aperçu local uniquement ; aucune image ou facture n'est envoyée vers un service d'IA externe.
+4. Autorisations utilisées
+Notifications (POST_NOTIFICATIONS, facultative sur Android 13+) : uniquement pour afficher les rappels locaux d'échéances que vous activez.
+Photos et documents (sans autorisation de stockage large) : l'ajout de justificatifs passe par les sélecteurs sécurisés du système Android ; BillWise accède seulement au fichier que vous choisissez.
+Partage / Export : les fichiers CSV, PDF et sauvegardes JSON sont générés localement et partagés uniquement lorsque vous déclenchez volontairement l'action via le menu système Android.
+5. Sauvegardes, sécurité et suppression des données
+Les données sont isolées dans le stockage privé Android de l'application. (La sauvegarde système Android standard est activée par défaut selon les réglages de votre téléphone.)
+Vous gardez un contrôle total : vous pouvez modifier, exporter ou supprimer définitivement toutes vos données et votre profil local à tout moment depuis Réglages → Supprimer le compte local et les données, ou en désinstallant l'application.
+6. Public visé et protection des enfants
+BillWise s'adresse à un public adulte (18 ans et plus) pour la gestion personnelle de factures et d'abonnements et ne collecte sciemment aucune donnée auprès d'enfants.
+7. Modifications et contact
+Cette politique peut être mise à jour si de nouvelles fonctionnalités (comme une synchronisation optionnelle) sont ajoutées à l'avenir. Pour toute question : [ meite.phetegue@gmail.com].
