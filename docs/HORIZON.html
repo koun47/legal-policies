@@ -1,0 +1,39 @@
+Politique de confidentialité — HORIZON
+Application : HORIZON (com.louange.horizonbudget)
+Contact : [ meite.phetegue@gmail.com]
+1. Principe général : 100 % hors ligne et zéro collecte
+HORIZON est une application de gestion budgétaire personnelle conçue pour fonctionner strictement hors ligne.
+Nous ne collectons, ne transmettons, ne stockons sur aucun serveur externe, ne vendons et ne partageons aucune donnée personnelle ni financière. L'application ne dispose d'aucun serveur distant, d'aucun compte cloud, d'aucun service d'analyse (analytics), d'aucun traceur publicitaire et ne demande aucune permission d'accès à Internet.
+2. Données enregistrées localement sur votre appareil
+Toutes les informations que vous saisissez dans HORIZON restent exclusivement sur votre téléphone ou tablette, notamment :
+Informations de profil local (facultatives) : nom, prénom, adresse e-mail locale (si vous choisissez de créer un compte local plutôt que d'utiliser le mode Invité), préférence de langue (FR, EN, العربية) et devise.
+Données financières : comptes (espèces, banque, épargne), opérations réelles et prévues, récurrences, dettes/créances et remboursements, tontines (daret) et paramètres de seuil de sécurité.
+Données de sécurité locales : empreinte cryptographique du mot de passe et de la clé de récupération hors ligne (jamais stockés en clair).
+Votre adresse e-mail locale n'est jamais utilisée pour envoyer des messages, des publicités ou une récupération de mot de passe : elle reste uniquement sur l'appareil.
+3. Sécurité et chiffrement
+HORIZON protège vos données locales grâce aux mécanismes suivants :
+Base de données chiffrée avec SQLCipher.
+Clé de chiffrement protégée par Android Keystore.
+Mots de passe et clés de récupération hachés avec Argon2id (aucun mot de passe n'est conservé en clair).
+Sauvegardes manuelles chiffrées (export/import) protégées par Argon2id, AES-256-GCM et une vérification d'intégrité SHA-256 avant toute restauration.
+Aucune sauvegarde cloud automatique : allowBackup="false" et règles d'extraction/sauvegarde restrictives pour empêcher la copie automatique des données vers des serveurs tiers.
+4. Permissions Android utilisées
+HORIZON applique le principe du moindre privilège et ne demande qu'une seule autorisation :
+USE_BIOMETRIC (facultative, uniquement si vous activez le déverrouillage biométrique) : permet de déverrouiller l'application via le lecteur d'empreinte ou la reconnaissance biométrique native d'Android (BiometricPrompt). HORIZON n'accède jamais à vos données biométriques brutes.
+L'application utilise le sélecteur de fichiers système Android (Storage Access Framework) lorsque vous exportez ou importez manuellement une sauvegarde chiffrée, sans demander de permission d'accès large à vos fichiers ou photos.
+Aucune autre permission sensible n'est demandée (pas d'Internet, pas de SMS, pas de localisation, pas de contacts, pas de micro, pas de caméra, pas d'identifiant publicitaire).
+5. Conservation, suppression et sauvegardes
+Contrôle total : vous pouvez modifier ou supprimer vos opérations, comptes, dettes et tontines à tout moment directement dans l'application.
+Suppression complète : désinstaller HORIZON ou effacer ses données depuis les paramètres Android supprime définitivement toutes les données enregistrées sur l'appareil.
+Récupération : aucune récupération par e-mail ou par le support n'est possible. Sans sauvegarde chiffrée exportée manuellement ni votre clé de récupération unique, les données perdues ne peuvent pas être restaurées.
+6. Services tiers et publicité
+HORIZON :
+N'intègre aucune publicité et aucun SDK publicitaire.
+N'utilise aucun outil de suivi ou d'analyse (ex. pas de Firebase Analytics, Crashlytics ou traceurs équivalents).
+Ne partage aucune donnée avec des tiers.
+7. Protection des mineurs
+HORIZON ne collecte aucune donnée personnelle en ligne et ne cible pas spécifiquement les enfants de moins de 13 ans.
+8. Modifications de cette politique
+En cas d'évolution future de l'application (notamment si une fonctionnalité réseau ou de synchronisation devait être ajoutée), cette politique de confidentialité sera mise à jour avec une nouvelle date de révision et vous en serez informé avant toute collecte.
+9. Contact
+Pour toute question concernant cette politique de confidentialité ou l'application HORIZON, vous pouvez nous contacter à : [ meite.phetegue@gmail.com].
