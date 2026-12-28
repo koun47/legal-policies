@@ -1,0 +1,39 @@
+Politique de confidentialité — ZENITH
+Application : ZENITH
+Identifiant du paquet : com.louange.zenith.qvxkmt
+Contact : [ meite.phetegue@gmail.com ]
+1. Principe fondamental : 100 % hors ligne et locale
+ZENITH est conçue pour respecter intégralement votre vie privée. L'application fonctionne exclusivement hors ligne sur votre appareil :
+Aucune donnée personnelle n'est transmise vers un serveur distant ou un service cloud.
+Aucune permission INTERNET n'est demandée par l'application.
+Aucun compte en ligne, aucun SDK de publicité, aucun traceur analytique et aucun partage avec des tiers.
+La sauvegarde automatique vers le cloud est désactivée (allowBackup="false").
+2. Données stockées localement sur votre appareil
+Toutes les données restent strictement dans la mémoire interne privée de l'application (base de données locale Room/SQLite et préférences DataStore) :
+Profil local (facultatif) : prénom, nom, adresse e-mail éventuelle (non vérifiée en ligne et chiffrée via Android Keystore en AES-256-GCM) et code secret (haché avec PBKDF2WithHmacSHA256 et sel aléatoire, jamais stocké en clair). Vous pouvez aussi utiliser le mode invité sans créer de profil.
+Habitudes et préférences : langue (français, anglais, arabe), thème, objectifs quotidiens, règles de contrôle des applications, plages horaires, sessions de concentration, défis et progression ZENITH LEVEL.
+Statistiques d'utilisation (si autorisées) : les temps d'écran, sessions, déverrouillages et catégories sont lus en temps réel depuis le système Android (UsageStatsManager). Ils ne sont jamais envoyés à l'extérieur.
+Rapports exportés (CSV / PDF) : générés uniquement lorsque vous demandez un export local et partagés via FileProvider uniquement vers l'application de votre choix.
+3. Autorisations Android utilisées
+PACKAGE_USAGE_STATS (Accès aux données d'utilisation — facultative) : accordée manuellement dans les paramètres Android pour afficher votre temps d'écran réel. Sans cette autorisation, ZENITH n'affiche aucune statistique inventée.
+POST_NOTIFICATIONS (Notifications locales — facultative, Android 13+) : afficher des rappels locaux liés à vos sessions et plages de concentration.
+RECEIVE_BOOT_COMPLETED : replanifier vos rappels locaux de concentration après un redémarrage du téléphone.
+VIBRATE : retour haptique discret lors des interactions ou fins de session.
+Visibilité ciblée (<queries> MAIN / LAUNCHER) : lister uniquement les applications lançables pour vous permettre d'en suivre l'usage ou de définir des règles, sans utiliser la permission large QUERY_ALL_PACKAGES.
+Autorisations non utilisées : ZENITH n'utilise ni service d'accessibilité (BIND_ACCESSIBILITY_SERVICE), ni superposition d'écran (SYSTEM_ALERT_WINDOW), ni localisation, ni caméra, ni microphone, ni contacts, ni SMS/appels, ni accès large au stockage photo/vidéo.
+4. Sécurité
+Verrouillage par code secret protégé par dérivation sécurisée (PBKDF2 + sel unique).
+Verrouillage biométrique local facultatif (géré directement par le système Android BiometricPrompt, aucune donnée biométrique n'est accessible par ZENITH).
+Chiffrement local de l'adresse e-mail de profil via Android Keystore.
+5. Vos droits et suppression des données
+Vous gardez un contrôle total sur vos données, à tout moment et directement dans l'application (Profil → Paramètres) :
+Modifier les informations de votre profil ou votre code secret.
+Révoquer l'accès aux statistiques d'utilisation ou aux notifications dans les paramètres Android.
+Supprimer définitivement votre profil local ou effectuer une réinitialisation complète effaçant immédiatement toutes les données locales.
+Désinstaller l'application supprime également l'intégralité des données locales associées.
+6. Protection des mineurs
+ZENITH ne collecte sciemment aucune donnée personnelle sur des serveurs et ne propose aucune publicité ni contenu externe.
+7. Modifications de cette politique
+Toute mise à jour de cette politique sera reflétée par une nouvelle date de révision en haut de ce document.
+8. Contact
+Pour toute question concernant la confidentialité de ZENITH : [ meite.phetegue@gmail.com ].
