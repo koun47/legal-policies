@@ -1,0 +1,35 @@
+Politique de confidentialité — StillMind
+Application : StillMind (com.louange.stillmind.kxvqzm)
+Contact : meite.phetegue1@gmail.com
+1. Principe fondamental : 100 % hors ligne et local
+StillMind est une application de bien-être numérique conçue pour fonctionner exclusivement sur votre appareil, sans connexion Internet ni serveur distant.
+Aucune autorisation Internet (INTERNET) n'est demandée par l'application.
+Aucune donnée n'est transmise, vendue, louée ou partagée avec l'éditeur ou des tiers.
+Aucun traceur, aucun outil d'analyse et aucune régie publicitaire ne sont intégrés.
+2. Données traitées localement sur votre appareil
+Toutes les données ci-dessous restent stockées uniquement dans la mémoire interne privée de votre appareil :
+Profils locaux (ou Mode invité) : prénom, nom, adresse e-mail facultative, objectifs de temps d'écran et temps de référence. En mode invité, aucune information personnelle ni code secret n'est requis.
+Sécurité locale : le code PIN est stocké sous forme d'empreinte hachée et salée (PBKDF2-HMAC-SHA256, 120 000 itérations) — jamais en clair. L'adresse e-mail facultative est chiffrée localement en AES-256-GCM via l'Android Keystore. L'authentification biométrique facultative passe exclusivement par l'API système d'Android : StillMind n'accède à aucune donnée biométrique et n'en stocke aucune.
+Statistiques d'utilisation des applications : si vous activez l'accès dans les paramètres Android, StillMind lit localement le nom des applications installées ayant un lanceur, leur catégorie et leur durée d'utilisation quotidienne afin d'afficher vos tableaux de bord et rapports.
+Activité et réglages StillMind : règles de contrôle par application, profils de verrouillage, sessions de concentration (Focus Room), défis personnels, motifs saisis lors des déverrouillages d'urgence, langue (FR / EN / AR), thème et préférences de notifications.
+3. Autorisations Android utilisées
+StillMind applique le principe du moindre privilège :
+Autorisation	Finalité	Obligatoire ?
+PACKAGE_USAGE_STATS (Accès à l'utilisation)	Lire vos statistiques réelles de temps d'écran sur l'appareil	Non (accordée manuellement par vous dans les paramètres système)
+POST_NOTIFICATIONS	Afficher des rappels de focus, alertes de limites et résumés locaux	Non
+VIBRATE	Offrir un léger retour haptique en fin de session	Oui (automatique)
+StillMind n'utilise pas le service d'accessibilité (BIND_ACCESSIBILITY_SERVICE), pas la superposition d'écran (SYSTEM_ALERT_WINDOW), pas l'accès global aux paquets (QUERY_ALL_PACKAGES) et pas l'autorisation INTERNET. L'application interroge uniquement les applications disposant d'une icône de lancement (LAUNCHER).
+4. Sauvegarde, transfert et exportation
+Aucune sauvegarde cloud : la sauvegarde automatique Android (allowBackup) ainsi que l'extraction/transfert automatique de la base de données, des préférences et des fichiers sont désactivés.
+Exports CSV / PDF : lorsque vous choisissez d'exporter un rapport « Ma vie numérique », le fichier est généré localement. Il n'est partagé avec une autre application (messagerie, e-mail, disque) que si vous déclenchez volontairement l'action via le sélecteur de partage Android (FileProvider sécurisé).
+5. Conservation et suppression de vos données
+Vos données sont conservées sur votre appareil tant que vous utilisez StillMind. Vous gardez un contrôle total et immédiat :
+Supprimer un profil actif depuis les Paramètres de l'application.
+Effacer toutes les données locales (profils, statistiques enregistrées, règles, sessions, défis, journaux, préférences et fichiers exportés) depuis les Paramètres.
+Désinstaller StillMind, ce qui supprime automatiquement l'ensemble des données locales stockées par l'application.
+6. Confidentialité des enfants
+StillMind est une application de bien-être numérique destinée au grand public et ne collecte sciemment aucune donnée personnelle d'enfants de moins de 13 ans.
+7. Modifications de cette politique
+En cas d'évolution de l'application (par exemple l'ajout d'une nouvelle fonctionnalité ou d'une nouvelle autorisation), cette politique de confidentialité sera mise à jour avec une nouvelle date d'effet.
+8. Contact
+Pour toute question concernant la confidentialité ou la gestion de vos données dans StillMind, vous pouvez contacter : meite.phetegue1@gmail.com.
